@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+intervals_key
+.coach/
+coach-data/
+strava_*.json
+.vercel/
+node_modules/
+.DS_Store
+__pycache__/
