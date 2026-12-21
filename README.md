@@ -4,7 +4,7 @@ An AI running and triathlon coach, built as a Claude skill (`mind-body-run-coach
 
 Live site: https://pain-locker.vercel.app
 
-I built it with Claude Code. Four people use it, including me.
+I built it with Claude Code. Six people use it, including me.
 
 ## What it does
 
